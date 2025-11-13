@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fixo — Profesionales fiables para tu hogar y empresa</title>
+    <meta name="description" content="Fixo conecta a particulares y empresas con profesionales técnicos fiables: fontaneros, pintores, electricistas, renovables, climatización, mudanzas y más. Precios fijos, pagos seguros y soporte." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#">Fixo</a>
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#caracteristicas">Características</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#planes">Planes</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob-blue" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob-orange" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-text" data-animate="up">
+            <h1>
+              Encuentra profesionales de calidad,
+              <span class="accent">rápido y sin sorpresas</span>
+            </h1>
+            <p class="subtitle">
+              Fixo es la plataforma que conecta a particulares y empresas con
+              profesionales verificados: fontaneros, pintores, electricistas,
+              climatización, renovables, mudanzas, limpieza y más. Precios fijos,
+              pagos seguros y soporte.
+            </p>
+            <div class="cta-row">
+              <a id="btnPlay" class="store-btn play" href="#" role="button" data-tilt>
+                <span class="icon">
+                  <!-- Google Play SVG -->
+                  <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M325.3 234.3 93.9 3.1c-8.1-8.1-20.9-8.3-29.2-.5C53.3 13.9 0 64.7 0 64.7v382.6s53.3 50.8 64.7 62.1c8.3 7.8 21.1 7.6 29.2-.5L325.3 277.7c13.4-13.4 13.4-35.2 0-48.4z"/><path fill="#FDBA74" d="M341.3 250.7 448 187.3c22.4-13.4 22.4-48.3 0-61.7L126.7 0 341.3 250.7z"/><path fill="#60A5FA" d="M341.3 261.3 126.7 512l321.3-125.6c22.4-13.4 22.4-48.3 0-61.7l-106.7-63.4z"/></svg>
+                </span>
+                <span>Google Play</span>
+              </a>
+              <a id="btnAppStore" class="store-btn app" href="#" role="button" data-tilt>
+                <span class="icon">
+                  <!-- App Store SVG -->
+                  <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M349.9 48.2c-29.6 1.8-64.6 21.3-85.1 48.6-18.6 24.6-34.4 62.1-28.3 99.2 35.4 2.8 69.9-19.7 89.7-45.6 18.8-24.6 33.1-61 23.7-102.2zM296 206.5c-49.1 0-72.6 33.9-107.7 33.9-35.5 0-64.7-32.8-106.3-32.8-53.2 0-107.9 48.9-107.9 139.9 0 90.5 61.1 184.9 114.7 184.9 30.2 0 47.8-20.6 83.7-20.6 36.5 0 52.2 20.3 83.4 20.3 39.3 0 71.9-48.7 88.6-73.1 15.5-22.6 22.6-44.2 22.6-44.2-2.1-.9-43.3-15.5-43.3-61.7 0-41.6 33.9-60.4 33.9-60.4-18.5-26.9-46.7-46.2-85.7-46.2z"/></svg>
+                </span>
+                <span>App Store</span>
+              </a>
+            </div>
+            <div class="stats" data-stagger>
+              <div class="stat" data-animate="up"><span class="num" data-target="12000">0</span><span class="label">Profesionales</span></div>
+              <div class="stat" data-animate="up"><span class="num" data-target="53">0</span><span class="label">Ciudades</span></div>
+              <div class="stat" data-animate="up"><span class="num" data-target="50000">0</span><span class="label">Servicios</span></div>
+            </div>
+          </div>
+          <div class="hero-card" data-animate="up" data-tilt>
+            <h2>Acceso anticipado</h2>
+            <p>Déjanos tus datos y te avisamos al lanzar.</p>
+            <form id="leadForm" novalidate>
+              <div class="form-row">
+                <label>Nombre completo</label>
+                <input type="text" name="name" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-row">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="tu@email.com" required />
+              </div>
+              <div class="form-row">
+                <label>Teléfono (opcional)</label>
+                <input type="tel" name="phone" placeholder="+34 600 000 000" />
+              </div>
+              <div class="form-row">
+                <label>¿Quién eres?</label>
+                <select name="userType" required>
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option value="particular">Particular</option>
+                  <option value="empresa">Empresa</option>
+                  <option value="profesional">Profesional</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label>Intereses principales</label>
+                <select name="interests" multiple>
+                  <option>Fontanería</option>
+                  <option>Pintura</option>
+                  <option>Electricidad</option>
+                  <option>Energías renovables</option>
+                  <option>Climatización</option>
+                  <option>Cristalería</option>
+                  <option>Mantenimiento</option>
+                  <option>Jardinería</option>
+                  <option>Limpieza profesional</option>
+                  <option>Conserjería</option>
+                  <option>Cerrajería</option>
+                  <option>Mudanzas</option>
+                  <option>Interiorismo</option>
+                  <option>Reformas</option>
+                </select>
+              </div>
+              <div class="form-row checkbox">
+                <input type="checkbox" id="consent" name="consent" required />
+                <label for="consent">Acepto ser contactado y la política de privacidad</label>
+              </div>
+              <button type="submit" class="primary-btn">Quiero ser el primero</button>
+              <p class="form-note">Sin spam. Solo te avisaremos del lanzamiento y novedades.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Características -->
+      <section id="caracteristicas" class="section">
+        <div class="container">
+          <h2 class="center">Lo que hace a Fixo diferente</h2>
+          <div class="features" data-stagger>
+            <div class="feature" data-animate="up" data-tilt>
+              <div class="f-icon">💬</div>
+              <h3>Filtro avanzado y asistencia</h3>
+              <p>Encuentra profesionales verificados según experiencia, cercanía, valoraciones, idiomas, certificados y más. Pide ayuda al chatbot o a nuestro staff.</p>
+            </div>
+            <div class="feature" data-animate="up" data-tilt>
+              <div class="f-icon">🔒</div>
+              <h3>Pagos seguros y precios fijos</h3>
+              <p>Sin sorpresas: el pago se retiene hasta que ambas partes confirman que el trabajo se realizó correctamente.</p>
+            </div>
+            <div class="feature" data-animate="up" data-tilt>
+              <div class="f-icon">📈</div>
+              <h3>Planes para empresas y pros</h3>
+              <p>Suscripciones para tranquilidad y eficiencia: ahorro de costes, asesoría, reducción de comisiones y gestión integral del negocio.</p>
+            </div>
+            <div class="feature" data-animate="up" data-tilt>
+              <div class="f-icon">⚡</div>
+              <h3>Todo en un solo lugar</h3>
+              <p>Solicita, programa, aprueba y paga. Olvídate de complicaciones y largas búsquedas: Fixo se encarga del resto.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cómo funciona -->
+      <section id="como-funciona" class="section alt">
+        <div class="container">
+          <h2 class="center">Cómo funciona</h2>
+          <div class="steps" data-stagger>
+            <div class="step" data-animate="up">
+              <div class="step-num">1</div>
+              <h3>Elige profesional</h3>
+              <p>Filtra por lo que más valoras: experiencia, cercanía, valoraciones, idiomas, certificados y más.</p>
+            </div>
+            <div class="step" data-animate="up">
+              <div class="step-num">2</div>
+              <h3>Define el servicio</h3>
+              <p>Con ayuda del chatbot experto o nuestro equipo: precios claros y fijos.</p>
+            </div>
+            <div class="step" data-animate="up">
+              <div class="step-num">3</div>
+              <h3>Trabajo y confirmación</h3>
+              <p>El profesional realiza el servicio, ambas partes confirman y se libera el pago.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Planes -->
+      <section id="planes" class="section">
+        <div class="container">
+          <h2 class="center">Planes para cada necesidad</h2>
+          <div class="plans" data-stagger>
+            <div class="plan-card" data-animate="up" data-tilt>
+              <h3>Básico</h3>
+              <p>Ideal para particulares: acceso a profesionales de calidad y precios fijos.</p>
+              <ul>
+                <li>Filtro avanzado</li>
+                <li>Pagos seguros</li>
+                <li>Soporte estándar</li>
+              </ul>
+            </div>
+            <div class="plan-card highlight" data-animate="up" data-tilt>
+              <h3>Empresas</h3>
+              <p>Para gestores y clientes especiales: tranquilidad, anticipación y ahorro.</p>
+              <ul>
+                <li>Servicios recurrentes</li>
+                <li>Asesoría dedicada</li>
+                <li>Optimización de costes</li>
+              </ul>
+            </div>
+            <div class="plan-card" data-animate="up" data-tilt>
+              <h3>Profesional</h3>
+              <p>Modo profesional: herramientas para gestionar negocio, cobros y visibilidad.</p>
+              <ul>
+                <li>Perfil profesional</li>
+                <li>Estadísticas</li>
+                <li>Suscripciones con menos comisiones</li>
+              </ul>
+            </div>
+          </div>
+          <div class="center">
+            <a href="#contacto" class="secondary-btn">Quiero saber más</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacto / Interés -->
+      <section id="contacto" class="section alt">
+        <div class="container narrow">
+          <h2 class="center">¿Te interesa Fixo?</h2>
+          <p class="center">Déjanos tu email para avisarte del lanzamiento y dar acceso anticipado.</p>
+          <form id="leadFormSecondary" class="lead-secondary" novalidate data-animate="up">
+            <input type="email" name="email" placeholder="tu@email.com" required />
+            <button type="submit" class="primary-btn">Quiero acceso anticipado</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content" data-animate="up">
+        <div class="footer-brand">Fixo</div>
+        <div class="footer-links">
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+          <a href="#">Contacto</a>
+        </div>
+        <div class="footer-copy">© 2025 Fixo. Todos los derechos reservados.</div>
+      </div>
+    </footer>
+
+    <!-- Modal para botones de tienda (si no hay URL configurada) -->
+    <div class="modal" id="storeModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-card" role="dialog" aria-labelledby="storeModalTitle" aria-modal="true">
+        <h3 id="storeModalTitle">Próximamente en tiendas</h3>
+        <p>Déjanos tu email y te avisamos cuando esté disponible en tu tienda.</p>
+        <form id="storeModalForm" novalidate>
+          <input type="email" name="email" placeholder="tu@email.com" required />
+          <button type="submit" class="primary-btn">Avisadme al lanzar</button>
+        </form>
+        <button class="icon-btn" data-close aria-label="Cerrar">✕</button>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>

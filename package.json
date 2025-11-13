@@ -1,0 +1,17 @@
+{
+  "name": "fixo-landing-backend",
+  "version": "1.0.0",
+  "description": "Backend API para leads de la landing de Fixo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "joi": "^17.13.3"
+  }
+}
